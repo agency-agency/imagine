@@ -1,4 +1,4 @@
-import { shellBuild } from "@domicile-desktop/component-library/vite-shell";
+import { shellBuild } from "@domicile-desktop/sdk-vite";
 import { defineConfig } from "vite";
 import { options } from "./src/imagine/options.ts";
 
