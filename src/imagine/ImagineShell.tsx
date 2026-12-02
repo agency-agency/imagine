@@ -1,17 +1,17 @@
 // Imagine owns this shell; native components derive from pinned Manganese.
 // Extracted fork baseline: 67c29a9906905bd5e1679803232c2f510b3fed9e, MIT (LICENSE).
-import { applyAppearance } from "@domicile-desktop/component-library/appearance";
-import { DisplayProvider } from "@domicile-desktop/component-library/DisplayProvider";
-import { Provider } from "@domicile-desktop/component-library/Provider";
-import { applyTheme, DEFAULT_THEME } from "@domicile-desktop/component-library/theme-core";
+import { applyAppearance } from "@domicile-desktop/sdk-component-library/appearance";
+import { DisplayProvider } from "@domicile-desktop/sdk-component-library/DisplayProvider";
+import { Provider } from "@domicile-desktop/sdk-component-library/Provider";
+import { applyTheme, DEFAULT_THEME } from "@domicile-desktop/sdk-component-library/theme-core";
 import type { ImagineOptions } from "./ImagineOptions";
 import { applicationsConfigSchema } from "@domicile-desktop/manganese-launcher/applications-config";
 import { floatingRulesSchema } from "@domicile-desktop/manganese-window-management/floating/floating-rules";
 import { DEFAULT_KEYBINDINGS } from "@domicile-desktop/manganese-window-management/keyboard/commands";
 import { hostDisplays } from "@domicile-desktop/manganese-window-management/screens/host-displays";
-import { useAppearance } from "@domicile-desktop/react/appearance";
-import { useDomicile } from "@domicile-desktop/react/domicile-provider";
-import { mount } from "@domicile-desktop/react/mount";
+import { useAppearance } from "@domicile-desktop/sdk-react/appearance";
+import { useDomicile } from "@domicile-desktop/sdk-react/domicile-provider";
+import { mount } from "@domicile-desktop/sdk-react/mount";
 import type { Shell } from "@domicile-desktop/sdk/shell";
 import { useLayoutEffect, useMemo } from "react";
 import { Desktop } from "./Desktop";

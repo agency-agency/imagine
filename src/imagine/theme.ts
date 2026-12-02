@@ -1,7 +1,7 @@
 // Adapted from Manganese 67c29a9906905bd5e1679803232c2f510b3fed9e,
 // shell-manganese/src/theme. Copyright 2026 Connor Prussin; MIT (LICENSE).
-import type { ThemeSource } from "@domicile-desktop/component-library/theme-source";
-import { watchHost } from "@domicile-desktop/manganese-host/watch-host";
+import type { ThemeSource } from "@domicile-desktop/sdk-component-library/theme-source";
+import { watchHost } from "@domicile-desktop/sdk-react/watch-host";
 import type { Domicile } from "@domicile-desktop/sdk/desktop/desktop";
 import { themeSchema } from "@domicile-desktop/sdk/theme";
 

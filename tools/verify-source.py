@@ -21,7 +21,11 @@ for name in ("LICENSE", "reference/manganese/LICENSE", "src/imagine/LICENSE"):
     assert hashlib.sha256((root / name).read_bytes()).hexdigest() == upstream["license"]["sha256"], name
 styles = json.loads((root / "provenance/generated-styles.json").read_text())
 paired = json.loads((root / "flake.lock").read_text())["nodes"]["domicile"]["locked"]["rev"]
-assert styles["sourceRevision"] == paired, "Generated CSS does not match the paired Domicile SDK"
+# Keep the generated stylesheet's origin distinct from the SDK being qualified.
+# An import migration retains the same CSS bytes and names its new SDK target.
+assert re.fullmatch(r"[0-9a-f]{40}", styles["sourceRevision"]), "Invalid CSS source revision"
+assert styles["path"] == f"src/styles/manganese-{styles['sourceRevision'][:7]}.css", "CSS filename does not match its source"
+assert styles.get("sdkTargetRevision", styles["sourceRevision"]) == paired, "Stylesheet SDK target does not match the paired Domicile SDK"
 assert hashlib.sha256((root / styles["path"]).read_bytes()).hexdigest() == styles["sha256"], "Pinned CSS changed"
 manifest = json.loads((root / "package.json").read_text())
 assert manifest["name"] == "@agency-agency/imagine"

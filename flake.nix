@@ -4,7 +4,7 @@
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/d5cc6833999746cffdfe0598f7bc801a57b887a9";
     # Keep the SDK, builder and engine selected by this flake together.
-    domicile.url = "github:cprussin/domicile/6f4cabdcd3bb3b8992518a702e623972e1f07706";
+    domicile.url = "github:cprussin/domicile/69f8aa8c7636cf70618ec5fdc1101c4ec274ec3d";
   };
 
   outputs = inputs@{ self, nixpkgs, domicile }:

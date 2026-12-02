@@ -5,7 +5,7 @@ import { activeIdOf } from "@domicile-desktop/manganese-window-management/window
 import type { StageScreen } from "@domicile-desktop/manganese-window-management/screens/stage-screens";
 import { WindowKind, appIdOf, browserIdOf } from "@domicile-desktop/manganese-window-management/window";
 import type { BrowserWindow } from "@domicile-desktop/sdk/desktop/browser";
-import type { Display } from "@domicile-desktop/component-library/display-source";
+import type { Display } from "@domicile-desktop/sdk-component-library/display-source";
 
 export type Id<K extends string> = { kind: K; value: string };
 const id = <K extends string>(kind: K, value: string): Id<K> => ({kind,value});

@@ -1,9 +1,9 @@
 // Media-key notice wiring adapted from Manganese 67c29a9, MIT (LICENSE).
 // Stock notice components/audio controls; Agency's tested DRM and MPRIS APIs.
-import { AnimatedMicrophoneIcon } from "@domicile-desktop/component-library/AnimatedMicrophoneIcon";
-import { AnimatedSpeakerIcon } from "@domicile-desktop/component-library/AnimatedSpeakerIcon";
-import { useScreenRegion } from "@domicile-desktop/component-library/DisplayProvider";
-import { ChoiceToast, LevelToast } from "@domicile-desktop/component-library/LevelToast";
+import { AnimatedMicrophoneIcon } from "@domicile-desktop/sdk-component-library/AnimatedMicrophoneIcon";
+import { AnimatedSpeakerIcon } from "@domicile-desktop/sdk-component-library/AnimatedSpeakerIcon";
+import { useScreenRegion } from "@domicile-desktop/sdk-component-library/DisplayProvider";
+import { ChoiceToast, LevelToast } from "@domicile-desktop/sdk-component-library/LevelToast";
 import { inhibitIdle } from "@domicile-desktop/manganese-bar-module-idle-inhibitor/portal-inhibit";
 import { useVolumeKeys } from "@domicile-desktop/manganese-bar-module-volume/useVolumeKeys";
 import { MediaKey } from "@domicile-desktop/manganese-window-management/keyboard/media-key";

@@ -1,8 +1,8 @@
 import { Fragment, useEffect, useEffectEvent, useMemo, useState } from "react";
 import { createPortal } from "react-dom";
-import { AnimatedCloseIcon } from "@domicile-desktop/component-library/AnimatedCloseIcon";
-import { AnimatedFloatIcon } from "@domicile-desktop/component-library/AnimatedFloatIcon";
-import { AnimatedMaximizeIcon } from "@domicile-desktop/component-library/AnimatedMaximizeIcon";
+import { AnimatedCloseIcon } from "@domicile-desktop/sdk-component-library/AnimatedCloseIcon";
+import { AnimatedFloatIcon } from "@domicile-desktop/sdk-component-library/AnimatedFloatIcon";
+import { AnimatedMaximizeIcon } from "@domicile-desktop/sdk-component-library/AnimatedMaximizeIcon";
 import type { Geometry } from "@domicile-desktop/manganese-window-management/placement";
 import type { Rect } from "@domicile-desktop/manganese-window-management/rect";
 import type { StageScreen } from "@domicile-desktop/manganese-window-management/screens/stage-screens";

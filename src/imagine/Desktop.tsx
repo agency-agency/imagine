@@ -1,10 +1,10 @@
 // Agency's local composition of the public Manganese desktop packages.
 // Window/chrome action wiring derives from stock 67c29a9, MIT (LICENSE).
-import { useDisplays } from "@domicile-desktop/component-library/DisplayProvider";
-import { applyFont } from "@domicile-desktop/component-library/font";
-import { createHandle } from "@domicile-desktop/component-library/Popover";
-import { PortalDialogs } from "@domicile-desktop/component-library/PortalDialogs";
-import { createToastManager } from "@domicile-desktop/component-library/Toaster";
+import { useDisplays } from "@domicile-desktop/sdk-component-library/DisplayProvider";
+import { applyFont } from "@domicile-desktop/sdk-component-library/font";
+import { createHandle } from "@domicile-desktop/sdk-component-library/Popover";
+import { PortalDialogs } from "@domicile-desktop/manganese-portal-dialogs";
+import { createToastManager } from "@domicile-desktop/sdk-component-library/Toaster";
 import { BarContext } from "@domicile-desktop/manganese-bar/bar-context";
 import { PanelKeyboardContext } from "@domicile-desktop/manganese-bar/panel-keyboard";
 import { useNightLight } from "@domicile-desktop/manganese-bar-module-brightness/useNightLight";
@@ -24,8 +24,8 @@ import { useTray } from "@domicile-desktop/manganese-bar-module-tray/useTray";
 import { useTrayOrder } from "@domicile-desktop/manganese-bar-module-tray/useTrayOrder";
 import { Clipboard } from "@domicile-desktop/manganese-clipboard/Clipboard";
 import { useClipboard } from "@domicile-desktop/manganese-clipboard/useClipboard";
-import { sharedIconTheme } from "@domicile-desktop/manganese-host/followed-icon-theme";
-import { useShellOptions } from "@domicile-desktop/manganese-host/useShellOptions";
+import { sharedIconTheme } from "@domicile-desktop/sdk/followed-icon-theme";
+import { useShellOptions } from "@domicile-desktop/sdk-react/use-shell-options";
 import { appSearch } from "@domicile-desktop/manganese-launcher/app-search";
 import type { ApplicationsConfig } from "@domicile-desktop/manganese-launcher/applications-config";
 import { Launcher } from "@domicile-desktop/manganese-launcher/Launcher";
@@ -55,8 +55,8 @@ import { usePointerWarp } from "@domicile-desktop/manganese-window-management/us
 import { WindowKind } from "@domicile-desktop/manganese-window-management/window";
 import { activeIsPrivate, closedBrowsersOf, screenOfApp, WindowAction, WindowActionKind } from "@domicile-desktop/manganese-window-management/window-state";
 import { WorkspacesContext } from "@domicile-desktop/manganese-window-management/workspaces-context";
-import { useDomicile } from "@domicile-desktop/react/domicile-provider";
-import { useSharedWatch } from "@domicile-desktop/react/use-shared-watch";
+import { useDomicile } from "@domicile-desktop/sdk-react/domicile-provider";
+import { useSharedWatch } from "@domicile-desktop/sdk-react/use-shared-watch";
 import { previewFile } from "@domicile-desktop/sdk/file-preview";
 import { ownedChords } from "@domicile-desktop/sdk/own-keybindings";
 import type { ShellKeybindings } from "@domicile-desktop/sdk/own-keybindings";
