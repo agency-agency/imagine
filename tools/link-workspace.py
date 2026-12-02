@@ -2,16 +2,14 @@
 """Link declared dependencies from the pinned Domicile build, without install."""
 from pathlib import Path
 import json
-import os
 import sys
 
 project, workspace = map(Path, sys.argv[1:])
 manifest = json.loads((project / "package.json").read_text())
 installed = {}
-for directory, children, files in os.walk(workspace):
-    children[:] = [name for name in children if name not in ("node_modules", ".git")]
-    if "package.json" in files:
-        path = Path(directory) / "package.json"
+workspace_manifest = json.loads((workspace / "package.json").read_text())
+for pattern in workspace_manifest["workspaces"]:
+    for path in workspace.glob(pattern + "/package.json"):
         package = json.loads(path.read_text())
         installed[package["name"]] = path.parent
 
