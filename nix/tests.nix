@@ -1,4 +1,4 @@
-{ pkgs, source, builder, bun }:
+{ pkgs, source, domicilePackage, bun }:
 pkgs.runCommand "imagine-unit-tests" {
   nativeBuildInputs = [ pkgs.python3 bun ];
 } ''
@@ -8,8 +8,8 @@ pkgs.runCommand "imagine-unit-tests" {
   chmod -R u+w package
   # The public builder fixes the paired Domicile workspace. No registry
   # installation or dependency resolution occurs in this check.
-  workspace=$(awk '/--domicile / { print $2; exit }' ${builder})
-  test -d "$workspace/packages"
+  workspace=${domicilePackage}/libexec/domicile/workspace
+  test -d "$workspace/platform"
   python3 ${../tools/link-workspace.py} package "$workspace"
   cd package
   bun test ./src

@@ -52,7 +52,7 @@
           unit = import ./nix/tests.nix {
             inherit pkgs;
             source = self;
-            builder = desktop.builder;
+            domicilePackage = desktop.domicile;
             bun = domicile.legacyPackages.${system}.bun;
           };
         });

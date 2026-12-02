@@ -43,8 +43,8 @@
     "@domicile-desktop/system-apps": "0.0.0-alpha-69f8aa8c7636",
     "@domicile-desktop/system-audio": "0.0.0-alpha-69f8aa8c7636",
     "@domicile-desktop/system-backlight": "0.0.0-alpha-69f8aa8c7636",
-    "react": "19.2.8",
-    "react-dom": "19.2.8"
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "scripts": {
     "build": "vite build",
@@ -52,7 +52,7 @@
     "verify": "python3 tools/verify-source.py"
   },
   "devDependencies": {
-    "vite": "8.2.2"
+    "vite": "8.3.8"
   },
   "repository": {
     "type": "git",
